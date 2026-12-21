@@ -1,1 +1,21 @@
+Feature_Name,Importance_Rank,Clinical_Domain,Data_Type,Description_and_Encoding
+Target_mRS,-,Outcome,Binary,出院時預後: 0=(mRS 0-2 良好); 1=(mRS 3-6 不良)
+Tube_feeding,1,Interventions,Binary,鼻胃管灌食: 0=無; 1=有
+EMS,2,Admission_Context,Binary,搭乘救護車到院: 0=否; 1=是
+Age,3,Basic_Information,Ordinal,病患年齡分級: 0=(<=45歲); 1=(>45且<65歲); 2=(>=65歲)
+GCS_V,4,Neurological,Ordinal,昏迷指數語音反應: 1~5分
+ALB,5,Laboratory,Ordinal,血清白蛋白(g/dL)分級: 0=嚴重低下(<2.5); 1=中度低下(2.5–3.4); 2=正常(3.5–5.0); 3=升高(>5.0)
+CRP,6,Laboratory,Ordinal,C反應蛋白(mg/L)分級: 0=(<0.5); 1=(0.5–0.9); 2=(1–2.9); 3=(3–9.9); 4=(>=10)
+GCS_M,7,Neurological,Ordinal,昏迷指數運動反應: 1~6分
+FPG,8,Laboratory,Ordinal,空腹血糖(mg/dL)分級: 0=正常(<100); 1=前期(100–125); 2=糖尿病(>=126)
+Outpatient_Transfer,9,Admission_Context,Binary,門診轉入: 0=否; 1=是
+Stroke_Subtype,10,Stroke_Type,Categorical,中風亞型: 0=Ischemic(缺血性); 1=Hemorrhagic(出血性)
+BT,11,Vitals,Ordinal,體溫(Celsius)分級: 0=低體溫(<35.0); 1=邊緣偏低(35.0–36.4); 2=正常(36.5–37.5); 3=微燒(37.6–37.9); 4=發燒(>=38.0)
+BMI,12,Basic_Information,Ordinal,身體質量指數分級: 0=過輕(<18.5); 1=正常(18.5–23.9); 2=過重(24.0–26.9); 3=肥胖(>=27.0)
+Antithrombotic_therapy,13,Medical_Treatments,Binary,抗血栓治療: 0=無; 1=有
+No_Complication,14,Complications,Binary,無併發症: 0=否; 1=是
+Unemployed_Status,15,Basic_Information,Binary,無業狀態: 0=否; 1=是
+Infectious_Complication,16,Complications,Binary,感染性併發症: 0=無; 1=有
+Hb,17,Laboratory,Binary,血紅素(g/dL)分級: 0=正常(男13–17、女12–16); 1=異常(低於或高於此範圍)
+
 
