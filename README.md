@@ -21,18 +21,20 @@
 ## 📊 模型效能與技術展示 (Technical Showcase)
 
 ### 1. 最小充分預測特徵集界定 (Feature Selection)
-*<img width="897" height="385" alt="image" src="https://github.com/user-attachments/assets/47292f7c-5d83-45c7-9f95-f1e9ac30fbd7" *   
+<img width="897" height="385" alt="image" src="https://github.com/user-attachments/assets/47292f7c-5d83-45c7-9f95-f1e9ac30fbd7" 
 
 > **學習曲線與特徵截斷點**
 > 導入前向逐步選取 (Forward Stepwise Selection) 策略。結果顯示，模型在納入 11 個 (早期) 與 17 個 (全期) 特徵後，AUC 已達效能高原期，後續加入變數邊際效益遞減。
 
 ### 2. 特徵精簡後的效能維持 (Model Performance)
-*(請將圖 3-4：完整特徵 vs 精簡特徵 AUC 比較 拖曳至此處放開)*
+<img width="903" height="467" alt="image" src="https://github.com/user-attachments/assets/00edd933-402a-4a6e-9386-2e25648e0f22" />
+
 > **精簡模型 vs 完整模型**
 > 大幅刪減近 90% 的特徵維度後，精簡模型 (Parsimonious Model) 在獨立測試集上的 AUC (0.83~0.85) 依然維持極佳水準，甚至略優於完整特徵模型，成功排除冗餘與雜訊。
 
 ### 3. 反事實模擬與臨床決策支援 (Counterfactual Simulation)
-*(請將圖 3-13 或 3-15：預後翻轉效益模擬 拖曳至此處放開)*
+<img width="915" height="615" alt="image" src="https://github.com/user-attachments/assets/862d980c-e6b7-4ae2-aa80-4206af39ce10" />
+
 > **最佳化內科照護組合效益分析**
 > 透過反事實模擬發現，低風險個案對單一不利擾動極為敏感；而高風險個案則需仰賴「多面向照護組合」(如同步控制血糖、體溫與發炎指標) 方能產生顯著的預後翻轉效果，具象化了早期介入的重要性。
 
