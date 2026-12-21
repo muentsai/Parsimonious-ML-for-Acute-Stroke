@@ -21,7 +21,7 @@
 ## 📊 模型效能與技術展示 (Technical Showcase)
 
 ### 1. 最小充分預測特徵集界定 (Feature Selection)
-<img width="897" height="385" alt="image" src="https://github.com/user-attachments/assets/47292f7c-5d83-45c7-9f95-f1e9ac30fbd7" 
+<img width="895" height="395" alt="image" src="https://github.com/user-attachments/assets/1d7f163c-16ae-45ba-98f2-13ea91344094" />
 
 > **學習曲線與特徵截斷點**
 > 導入前向逐步選取 (Forward Stepwise Selection) 策略。結果顯示，模型在納入 11 個 (早期) 與 17 個 (全期) 特徵後，AUC 已達效能高原期，後續加入變數邊際效益遞減。
